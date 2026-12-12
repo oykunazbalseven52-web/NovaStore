@@ -1,0 +1,8 @@
+.env
+*.bak
+*.trn
+.DS_Store
+~$*
+**/~$*
+scripts/.show_*.command
+PROGRESS.md
